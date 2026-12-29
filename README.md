@@ -15,12 +15,16 @@ Choose **Kernel → Restart Kernel and Run All Cells**. Keep Python assertions e
 
 ## Find a calculation
 
-| Paper | What to check |
-|---|---|
-| Section 5 | Rounding inequalities for neighbor counts, cycles and matchings |
-| C1 · Proposition 6.2 | Both minimum gaps are positive over 37 intervals covering 82 tuples. |
-| C2 · Proposition 6.4 and Lemma 6.5 | The sign and corner tests hold for 74 ordinary and 10 short cases. |
-| C3 · Proposition 7.1 | All pivots are positive and the score is below 0.996 at each of 19 endpoints. |
-| C4 · Lemma 7.2 and Proposition 7.3 | After the root estimates, 146 direct tests and 30 comparisons cover all 176 matrices. |
+| Paper | Calculation | Expected result |
+|---|---|---|
+| Proposition 5.3 | Rounding on cycles and matchings | Positive margins at the limiting widths |
+| Proposition 5.4 | Rounding on $P$ and $Q_R$ | Two negative discriminants and the bound $5/8$ |
+| Proposition 6.2 · C1 | Distant vertex | 37 intervals covering 82 tuples |
+| Proposition 6.3 | Cases F and N | Both variance bounds below $0.018$ |
+| Proposition 6.4 · C2 | Ordinary determinant tests | 74 polynomials |
+| Lemma 6.5 · C2 | Short cases | 10 polynomials |
+| Proposition 7.1 · C3 | Four-vertex comparison | 19 scores below $0.996$ |
+| Lemma 7.2 · C4 | Distant root | Both depth estimates for each of six sign and degree pairs |
+| Proposition 7.3 · C4 | Tree matrices | 146 direct tests below $0.98$ and 30 comparisons |
 
 The paper derives the parameter ranges. The notebook checks the resulting identities and inequalities in exact arithmetic. Rounded output is for display only.
