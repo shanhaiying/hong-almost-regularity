@@ -12,6 +12,14 @@ The paper reduces the inequalities below to finite tests. The scripts use exact 
 | C3 · Proposition 7.1 | Positivity and trace bounds for 19 matrices | c3_aux.py, c3.py |
 | C4 · Lemma 7.2 and Proposition 7.3 | Distant-root bounds and the two tree constructions, including 72 and 74 retained matrices for the two signs | c4_aux.py, c4.py |
 
+## Run the notebooks
+
+[English](verification.ipynb) · [中文说明](verification-zh.ipynb)
+
+Both versions contain the same 25 executable cells with saved output. Open a notebook in Jupyter and run all cells in order. The main calculations, the second reconstruction of all 84 C2 inputs and the direct test of the 30 omitted C4 matrices run without companion files. For the final optional audit, keep the repository directories next to the notebook. This audit runs the 15 checks in recheck.py.
+
+The notebook outputs were computed with Python 3.12.16 and SymPy 1.13.1. The self-contained cells were also run with Python 3.11.7. The command-line scripts used for the paper are unchanged.
+
 ## Reproduce the computations
 
 Extract the archive and open a terminal in the folder containing this README. We used Python 3.11 and SymPy 1.13.1. Keep assertions enabled. Do not use -O, -OO or PYTHONOPTIMIZE.
