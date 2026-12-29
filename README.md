@@ -1,37 +1,26 @@
 # Almost regularity of graphs with minimum adjacency spectral radius
 
-[Read the computations with saved output](verification.ipynb) or [download the source files](https://github.com/shanhaiying/hong-almost-regularity/archive/refs/heads/main.zip).
+[Open the verification notebook](verification.ipynb) to read the calculations for Sections 5–7 with their saved output. Each group of cells explains how the parameters enter the proof, which inequalities are tested and how to interpret the results.
 
-The paper reduces the inequalities below to finite tests. The scripts use exact arithmetic. The counts refer to different mathematical objects and should not be added together.
+## Reproduce the calculations
 
-| Paper | What is checked | Files in checks/ |
-|---|---|---|
-| Section 5 | Auxiliary inequalities for rounding neighbor counts | rounding.py |
-| C1 · Proposition 6.2 | Bounds used to choose a distant vertex | c1.py |
-| C2 · Proposition 6.4 and Lemma 6.5 | Polynomial inequalities for three-vertex exchanges at 74 and 10 parameter tuples, respectively | c2_aux.py, c2.py |
-| C3 · Proposition 7.1 | Positivity and trace bounds for 19 matrices | c3_aux.py, c3.py |
-| C4 · Lemma 7.2 and Proposition 7.3 | Distant-root bounds and the two tree constructions, including 72 and 74 retained matrices for the two signs | c4_aux.py, c4.py |
+Download `verification.ipynb` and run these commands in its directory using Python 3.11.
 
-## Run the notebooks
+```shell
+python -m pip install jupyterlab sympy==1.13.1
+python -m jupyterlab verification.ipynb
+```
 
-[English](verification.ipynb) · [中文说明](verification-zh.ipynb)
+Choose **Kernel → Restart Kernel and Run All Cells**. Keep Python assertions enabled. All inputs are in the notebook. A successful run finishes without an exception. If a check fails, start with the first failing cell.
 
-Both versions contain the same 25 executable cells with saved output. Open a notebook in Jupyter and run all cells in order. The main calculations, the second reconstruction of all 84 C2 inputs and the direct test of the 30 omitted C4 matrices run without companion files. For the final optional audit, keep the repository directories next to the notebook. This audit runs the 15 checks in recheck.py.
+## Find a calculation
 
-The notebook outputs were computed with Python 3.12.16 and SymPy 1.13.1. The self-contained cells were also run with Python 3.11.7. The command-line scripts used for the paper are unchanged.
+| Paper | What to check |
+|---|---|
+| Section 5 | Rounding inequalities for neighbor counts, cycles and matchings |
+| C1 · Proposition 6.2 | Both minimum gaps are positive over 37 intervals covering 82 tuples. |
+| C2 · Proposition 6.4 and Lemma 6.5 | The sign and corner tests hold for 74 ordinary and 10 short cases. |
+| C3 · Proposition 7.1 | All pivots are positive and the score is below 0.996 at each of 19 endpoints. |
+| C4 · Lemma 7.2 and Proposition 7.3 | After the root estimates, 146 direct tests and 30 comparisons cover all 176 matrices. |
 
-## Reproduce the computations
-
-Extract the archive and open a terminal in the folder containing this README. We used Python 3.11 and SymPy 1.13.1. Keep assertions enabled. Do not use -O, -OO or PYTHONOPTIMIZE.
-
-    python -m pip install -r requirements.txt
-    python -B checks/verify.py
-
-The driver checks the hashes of the eight scripts and runs them in sequence. A successful run ends with “All exact checks passed.”
-
-## Additional checks
-
-    python -B recheck.py
-    python -B supplement/endpoint_rebuild.py .
-
-The first command runs cross-checks from independent/, including expanded determinants and coefficient comparisons. The second reconstructs the 84 input tuples for C2, compares them with the original list with multiplicities, and checks the Bernstein signs. Both commands stop on failure. These computations check the finite inequalities. The reductions to the stated domains are proved in the paper.
+The paper derives the parameter ranges. The notebook checks the resulting identities and inequalities in exact arithmetic. Rounded output is for display only.
