@@ -15,17 +15,21 @@ Choose **Kernel → Restart Kernel and Run All Cells**. Keep assertions enabled.
 
 ## Find a calculation
 
-| Paper | Calculation | Expected result |
+| Paper | Notebook heading | Expected result |
 |---|---|---|
-| Proposition 5.2 | Rounding between levels | Minimum slacks $59/153600$ and $91/76800$ |
-| Proposition 5.3 | Rounding on the two degree classes | Both discriminants negative and the required scalar bounds |
-| Proposition 6.2 · C1 | Distant vertex | 82 finite tuples and 10 unbounded families |
-| Proposition 6.3 | Bounds for $b\ge7$ | 34 polynomial checks |
-| Proposition 6.4 (i)–(iii) · C2 | Determinant and derivative | 20 boxes, 23,652 coefficients and 60 positive leading minors at the anchors |
-| Proposition 7.1 · C3 | Four vertices | 24 cases, 96 positive anchor minors and 3,320 positive coefficients |
-| Section 7 | Backward recurrence on distance levels | $17/44$ and $bb_*>0.27$ |
-| Proposition 7.2 · C4 | Root selection and leaf estimates | Six sign and degree pairs, both depth ranges and the exceptional case |
-| Proposition 7.2 · C4 | Tree matrices | 256 vertices in 12 groups. Matrix comparison covers 168 vertices. Direct evaluation covers 88 vertices and 12 means. Every vertex satisfies the strict bound $49/50$. |
+| Proposition 5.2 | Two-level rounding | Minimum slacks $59/153600$ and $91/76800$ |
+| Proposition 5.3 | Neighbor counts | Both discriminants are negative |
+| Proposition 6.2 | Small degrees | 82 parameter choices and 588 inequalities |
+| Proposition 6.2 | Large degrees | 10 families and 169 polynomial checks |
+| Proposition 6.3 | Cases F and N | 34 polynomial checks |
+| Proposition 6.4 | Parameter boxes | 16 boxes for $d\ge5$ |
+| Proposition 6.4 | Coefficients and minors | 20 boxes in total, 23,652 coefficients and 60 positive leading minors |
+| Proposition 7.1 | Four-vertex construction | 24 cases, 96 positive leading minors and 3,320 positive coefficients |
+| Section 7 | Distance levels | $17/44$ and $bb_*>0.27$ |
+| Proposition 7.2 | Root selection | Both depth ranges for all six pairs $(s,b)$ |
+| Proposition 7.2 | Endpoint and leaf estimates | Six endpoint pairs and both leaf estimates |
+| Proposition 7.2 | Polytope vertices | 256 vertices |
+| Proposition 7.2 | Matrix comparison | 168 vertices by comparison, 88 directly and 12 means. All 256 bounds are below $49/50$. |
 
 The paper derives the parameter ranges and proves that the graph constructions work. The notebook checks the resulting inequalities in exact arithmetic. Rounded values serve only for display.
 
