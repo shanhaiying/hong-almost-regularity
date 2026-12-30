@@ -15,21 +15,18 @@ Choose **Kernel → Restart Kernel and Run All Cells**. Keep assertions enabled.
 
 ## Find a calculation
 
-| Paper | Notebook heading | Expected result |
-|---|---|---|
-| Proposition 5.2 | Two-level rounding | Minimum slacks $59/153600$ and $91/76800$ |
-| Proposition 5.3 | Neighbor counts | Both discriminants are negative |
-| Proposition 6.2 | Small degrees | 82 parameter choices and 588 inequalities |
-| Proposition 6.2 | Large degrees | 10 families and 169 polynomial checks |
-| Proposition 6.3 | Cases F and N | 34 polynomial checks |
-| Proposition 6.4 | Parameter boxes | 16 boxes for $d\ge5$ |
-| Proposition 6.4 | Coefficients and minors | 20 boxes in total, 23,652 coefficients and 60 positive leading minors |
-| Proposition 7.1 | Four-vertex construction | 24 cases, 96 positive leading minors and 3,320 positive coefficients |
-| Section 7 | Distance levels | $17/44$ and $bb_*>0.27$ |
-| Proposition 7.2 | Root selection | Both depth ranges for all six pairs $(s,b)$ |
-| Proposition 7.2 | Endpoint and leaf estimates | Six endpoint pairs and both leaf estimates |
-| Proposition 7.2 | Polytope vertices | 256 vertices |
-| Proposition 7.2 | Matrix comparison | 168 vertices by comparison, 88 directly and 12 means. All 256 bounds are below $49/50$. |
+Each heading matches the paper. The text before each code cell states what it checks. Within a proposition the cells follow the proof in order.
+
+| Notebook heading | What the code checks |
+|---|---|
+| Proposition 5.2 | The rounding inequalities for both types. |
+| Proposition 5.3 | The two discriminants and the bounds on neighbor counts. |
+| Proposition 6.2 | The inequalities for 82 parameter choices with $3\le d\le7$, then the coefficient signs for $d\ge8$. |
+| Proposition 6.3 | The bounds in cases F and N for $b\ge7$. |
+| Proposition 6.4 | The coefficient signs and leading principal minors in 20 parameter boxes. |
+| Proposition 7.1 | The Bernstein coefficients and four leading principal minors in each of 24 cases. |
+| Section 7 | The distance estimates preceding Proposition 7.1. |
+| Proposition 7.2 | The inequalities for choosing a root, the endpoint and leaf estimates, the polytope vertices and the matrix comparisons. |
 
 The paper derives the parameter ranges and proves that the graph constructions work. The notebook checks the resulting inequalities in exact arithmetic. Rounded values serve only for display.
 
